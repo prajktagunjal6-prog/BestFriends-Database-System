@@ -1,0 +1,49 @@
+-- Step 1: Create Database
+CREATE DATABASE bestfriends;
+
+USE bestfriends;
+
+-- Step 2: Create Table
+
+CREATE TABLE Friends (
+    Friend_ID INT PRIMARY KEY,
+    Friend_Name VARCHAR(50) NOT NULL,
+    Age INT,
+    Gender VARCHAR(10),
+    Location VARCHAR(50),
+    Percentage DECIMAL(5,2)
+);
+
+-- Step 3: Insert Records
+INSERT INTO Friends
+(Friend_ID, Friend_Name, Age, Gender, Location, Percentage)
+VALUES
+(1, 'harshu', 20, 'Female', 'Mumbai', 91.50),
+(2, 'tanu', 19, 'Female', 'Pune', 82.20),
+(3, 'karuna', 21, 'Female', 'Delhi', 78.75),
+(4, 'rutu', 20, 'Female', 'Nagpur', 88.40),
+(5, 'dnyan', 22, 'Female', 'sangamner', 82.00);
+
+-- Step 4: Display All Records
+SELECT * FROM friends;
+
+-- Step 5: Rename Table
+
+ALTER TABLE friends
+RENAME TO all_friends;
+
+SELECT * FROM all_friends;
+
+-- Step 6: Remove City Column
+ALTER TABLE all_friends
+DROP COLUMN Location;
+-- Step 7: Display Updated Table
+
+SELECT * FROM all_friends;
+
+-- Step 8: Remove City Column
+ALTER TABLE all_friends
+DROP column Friend_ID;
+
+-- Step 9: Remove City Column
+SELECT * FROM all_friends;
